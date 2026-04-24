@@ -1,0 +1,5 @@
+node_modules
+deployable
+*.log
+part1_initial_code/server/.env
+part1_initial_code/client/.env
