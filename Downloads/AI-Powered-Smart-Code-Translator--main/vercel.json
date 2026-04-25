@@ -20,7 +20,7 @@
     },
     {
       "src": "/(.*)",
-      "dest": "/part1_initial_code/client/dist/$1"
+      "dest": "/part1_initial_code/client/dist/index.html"
     }
   ]
 }
